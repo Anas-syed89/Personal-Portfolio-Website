@@ -32,7 +32,7 @@ export const projects = [
       "A responsive shoe store frontend with product pages, cart management and forms.",
     status: "Completed",
     role: "Frontend Developer",
-    duration: "—",
+    duration: "1-week",
     year: "2026",
     type: "Personal Project",
     overview: [
@@ -63,7 +63,7 @@ export const projects = [
       "MediCare: a full stack system for managing hospital doctors, patients and appointments.",
     status: "Completed",
     role: "Full Stack Developer",
-    duration: "—",
+    duration: "2-week",
     year: "2026",
     type: "Personal Project",
     overview: [
@@ -94,7 +94,7 @@ export const projects = [
       "A desktop quiz app with separate teacher and student roles, built for my OOP course.",
     status: "Completed",
     role: "Team Member",
-    duration: "—",
+    duration: "1-week",
     year: "2026",
     type: "University Team Project",
     overview: [
@@ -125,7 +125,7 @@ export const projects = [
       "A responsive frontend website for a gents salon, built with pure HTML, CSS and JavaScript.",
     status: "Completed",
     role: "Frontend Developer",
-    duration: "—",
+    duration: "3-days",
     year: "2026",
     type: "Personal Project",
     overview: [
