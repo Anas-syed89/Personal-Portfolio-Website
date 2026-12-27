@@ -57,9 +57,9 @@ function Navbar() {
 
           {/* Navigation Links */}
           <div
-            className={`w-full flex-col items-center gap-5 overflow-hidden transition-all duration-500 ease-in-out lg:flex lg:w-auto lg:flex-1 lg:flex-row lg:justify-center lg:overflow-visible ${
+            className={`flex w-full flex-col items-center gap-5 overflow-hidden transition-all duration-500 ease-in-out lg:flex lg:w-auto lg:flex-1 lg:flex-row lg:justify-center lg:overflow-visible ${
               IsOpen
-                ? "flex max-h-96 translate-y-0 py-3 opacity-100"
+                ? "max-h-96 translate-y-0 py-3 opacity-100"
                 : "max-h-0 -translate-y-2 py-0 opacity-0 pointer-events-none lg:pointer-events-auto lg:max-h-none lg:translate-y-0 lg:py-0 lg:opacity-100"
             }`}
           >
