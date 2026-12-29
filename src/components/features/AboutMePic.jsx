@@ -1,11 +1,12 @@
 import myImg from "../../assets/Pics/AboutMePic.jpeg";
+
 const AboutMePic = () => {
   return (
-    <div className="relative mx-auto w-full max-w-[190px] aspect-[2/3] sm:max-w-[250px] md:max-w-[270px] lg:max-w-[320px] xl:max-w-[360px] cursor-zoom-in  hover:transition-all in-hover:duration-500 hover:duration-500 hover:scale-105">
+    <div className="relative mx-auto w-full max-w-[190px] aspect-[2/3] sm:max-w-[250px] md:max-w-[270px] lg:max-w-[320px] xl:max-w-[360px] cursor-zoom-in hover:transition-all in-hover:duration-500 hover:duration-500 hover:scale-105 animate-[mobileFloat_3s_ease-in-out_infinite] md:animate-none">
       {/* Peeche ki glow */}
-      <div className="absolute -inset-4 rounded-t-full rounded-b-3xl bg-gradient-to-tr from-indigo-400 to-pink-400 opacity-40 blur-2xl hover:shadow-2xl" />
+      <div className="absolute -inset-4 rounded-t-full rounded-b-3xl bg-gradient-to-tr from-indigo-400 to-pink-400 opacity-40 blur-2xl hover:shadow-2xl animate-pulse md:animate-none" />
 
-      {/* Chalti hui dashed outline (arch ke gird ghoomti hai) */}
+      {/* Chalti hui dashed outline */}
       <svg
         className="absolute -inset-3 h-[calc(100%+1.5rem)] w-[calc(100%+1.5rem)] pointer-events-none"
         viewBox="0 0 100 150"
@@ -39,6 +40,25 @@ const AboutMePic = () => {
           />
         </div>
       </div>
+
+      <style>
+        {`
+          @keyframes mobileFloat {
+            0%, 100% {
+              transform: translateY(0);
+            }
+            50% {
+              transform: translateY(-8px);
+            }
+          }
+
+          @media (prefers-reduced-motion: reduce) {
+            .mobile-float {
+              animation: none;
+            }
+          }
+        `}
+      </style>
     </div>
   );
 };
